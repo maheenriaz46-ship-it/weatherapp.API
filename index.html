@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Live Weather App</h1>
+        <p>Check real-time weather of any city</p>
+
+        <!-- Search Section -->
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name (e.g., London, Tokyo)">
+            <button id="searchBtn">Search <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <!-- Error message -->
+        <div id="errorMessage" class="error hidden"></div>
+
+        <!-- Weather Display -->
+        <div id="weatherInfo" class="weather-info hidden">
+            <h2 id="cityName"></h2>
+            <p id="temperature"></p>
+            <p id="condition"></p>
+            <img id="weatherIcon" src="" alt="Weather Icon">
+            <p id="humidity"></p>
+            <p id="windSpeed"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
